@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "@maplibre/maplibre-gl-style-spec": "^25.0.1",
+    "@maplibre/maplibre-gl-style-spec": "^27.3.0",
     "@versatiles/style": "~9.1.1",
     "tsx": "^4.23.15"
   },
